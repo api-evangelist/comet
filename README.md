@@ -66,13 +66,13 @@
 
 Comet is an enterprise AI/ML developer platform used by over 150,000 developers and organizations including Netflix, Uber, and Autodesk. Its flagship open-source product, Opik, is an LLM observability, evaluation, and optimization suite for building, testing, and monitoring generative AI applications, RAG systems, and agentic workflows — with tracing, automated LLM-as-a-judge and heuristic evaluations, prompt management and optimization, and production dashboards. Comet also provides classic MLOps tooling for experiment management, model registry, artifacts, and production monitoring. Opik exposes a full REST API, Python and TypeScript SDKs, a CLI, and an official Model Context Protocol (MCP) server, and runs on Comet Cloud, self-hosted (Docker/Kubernetes), or enterprise deployments. Sector: ai-enterprise-software.
 
-**Areas:** Company · Ai Enterprise Software · LLM Observability · LLMOps · MLOps · Evaluation · Experiment Tracking · Model Monitoring · Prompt Management · Agents · Open Source
+**Areas:** Company · Ai Enterprise Software · LLM Observability · LLMOps · MLOps · Evaluation · Experiment Tracking · Model Monitoring · Prompt Management · Agents · Open Source · Machine Learning
 
 ## Comet on APIs.io
 
 Everything profiled for Comet is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/comet/](https://apis.io/providers/comet/)** — or go straight to one of the APIs or properties below.
 
-### APIs (42)
+### APIs (52)
 
 - [Comet Agent Configs API](https://apis.io/apis/comet/comet-agent-configs-api/) — Agent configuration management
 - [Comet Agent Insights API](https://apis.io/apis/comet/comet-agent-insights-api/) — Agent Insights report results
@@ -116,6 +116,16 @@ Everything profiled for Comet is published on APIs.io rather than in this reposi
 - [Comet Welcome Wizard API](https://apis.io/apis/comet/comet-welcome-wizard-api/) — Welcome wizard tracking resources
 - [Comet Workspace permissions API](https://apis.io/apis/comet/comet-workspace-permissions-api/) — Workspace permissions related resources
 - [Comet Workspaces API](https://apis.io/apis/comet/comet-workspaces-api/) — Workspace related resources
+- [Comet REST API](https://apis.io/apis/comet/comet-rest-api/) — The Comet REST API exposes read endpoints (workspace, project, experiment data), write endpoints (data submission), and Model Production Monitoring (MPM)…
+- [Opik (GenAI Observability)](https://apis.io/apis/comet/opik/) — Opik is Comet's open-source GenAI observability product. It provides spans-based tracing, evaluations, prompt management, and dataset features over an HTTP…
+- [Comet Agent Insights enrollment API](https://apis.io/apis/comet/comet-agent-insights-enrollment-api/) — Internal auto-first-run rollout enrollment
+- [Comet Analytics queries API](https://apis.io/apis/comet/comet-analytics-queries-api/) — Free-form analytics SQL for Custom Charts
+- [Comet Dashboard saved queries API](https://apis.io/apis/comet/comet-dashboard-saved-queries-api/) — Internal endpoints for the queries Ollie chart widgets run
+- [Comet Guardrail models API](https://apis.io/apis/comet/comet-guardrail-models-api/) — Guardrail models a workspace trains on its own labelled data
+- [Comet Guardrail policies API](https://apis.io/apis/comet/comet-guardrail-policies-api/) — Workspace guardrail policy resources
+- [Comet Model Prices API](https://apis.io/apis/comet/comet-model-prices-api/) — Custom model prices of the workspace's organization
+- [Comet Topics API](https://apis.io/apis/comet/comet-topics-api/) — Internal topics operations
+- [Comet Views API](https://apis.io/apis/comet/comet-views-api/) — Generated view resources
 
 ### Published properties
 
@@ -126,6 +136,49 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Model Context Protocol servers that expose the API to agents.
 
 - [opik-mcp](https://apis.io/servers/comet/opik-mcp/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Comet Agentic Access](https://apis.io/agentic-access/comet/comet-agentic-access/)
+
+#### JSON Schema (163)
+
+The data models the API reads and writes.
+
+- [ActivateRequest](https://apis.io/schemas/comet/comet-activate-request/)
+- [AgentBlueprint_Public](https://apis.io/schemas/comet/comet-agent-blueprint-public/)
+- [AgentConfigCreate_Write](https://apis.io/schemas/comet/comet-agent-config-create-write/)
+- [AgentConfigEnvSetByName](https://apis.io/schemas/comet/comet-agent-config-env-set-by-name/)
+- [AgentConfigEnvUpdate](https://apis.io/schemas/comet/comet-agent-config-env-update/)
+- [AgentConfigRemoveValues](https://apis.io/schemas/comet/comet-agent-config-remove-values/)
+- [AgentInsightsIssuePage](https://apis.io/schemas/comet/comet-agent-insights-issue-page/)
+- [AgentInsightsIssueUpdate](https://apis.io/schemas/comet/comet-agent-insights-issue-update/)
+- [AgentInsightsIssueWithDetails](https://apis.io/schemas/comet/comet-agent-insights-issue-with-details/)
+- [AgentInsightsJob](https://apis.io/schemas/comet/comet-agent-insights-job/)
+- [AgentInsightsJobUpdate](https://apis.io/schemas/comet/comet-agent-insights-job-update/)
+- [AgentInsightsReport](https://apis.io/schemas/comet/comet-agent-insights-report/)
+- [AlertPage_Public](https://apis.io/schemas/comet/comet-alert-page-public/)
+- [Alert_Public](https://apis.io/schemas/comet/comet-alert-public/)
+- [Alert_Write](https://apis.io/schemas/comet/comet-alert-write/)
+- [AnalyticsQueryRequest](https://apis.io/schemas/comet/comet-analytics-query-request/)
+- [AnalyticsQueryResponse](https://apis.io/schemas/comet/comet-analytics-query-response/)
+- [AnnotationQueueBatch_Write](https://apis.io/schemas/comet/comet-annotation-queue-batch-write/)
+- [AnnotationQueuePage_Public](https://apis.io/schemas/comet/comet-annotation-queue-page-public/)
+- [AnnotationQueue_Public](https://apis.io/schemas/comet/comet-annotation-queue-public/)
+- [AnnotationQueueUpdate](https://apis.io/schemas/comet/comet-annotation-queue-update/)
+- [AnnotationQueue_Write](https://apis.io/schemas/comet/comet-annotation-queue-write/)
+- [AssertionResultBatch](https://apis.io/schemas/comet/comet-assertion-result-batch/)
+- [AttachmentPage](https://apis.io/schemas/comet/comet-attachment-page/)
+- [AuthDetailsHolder](https://apis.io/schemas/comet/comet-auth-details-holder/)
+- …and 138 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Comet Context](https://apis.io/jsonld/comet/comet-context/)
 
 #### Collections (42)
 
@@ -158,11 +211,42 @@ Postman and Open Collection request collections.
 - [Opik REST OpenTelemetry Ingestion API](https://apis.io/collections/comet/open-comet-opentelemetry-ingestion-api/)
 - …and 17 more published on APIs.io
 
-#### Overlays (1)
+#### Overlays (63)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Comet Opik Overlay](https://apis.io/overlays/comet/comet-opik-overlay/)
+- [Comet Agent Configs Api Phrasing Overlay](https://apis.io/overlays/comet/comet-agent-configs-api-phrasing-overlay/)
+- [Comet Agent Insights Api Phrasing Overlay](https://apis.io/overlays/comet/comet-agent-insights-api-phrasing-overlay/)
+- [Comet Agent Insights Jobs Api Phrasing Overlay](https://apis.io/overlays/comet/comet-agent-insights-jobs-api-phrasing-overlay/)
+- [Comet Alerts Api Certification Overlay](https://apis.io/overlays/comet/comet-alerts-api-certification-overlay/)
+- [Comet Alerts Api Phrasing Overlay](https://apis.io/overlays/comet/comet-alerts-api-phrasing-overlay/)
+- [Comet Annotation Queues Api Certification Overlay](https://apis.io/overlays/comet/comet-annotation-queues-api-certification-overlay/)
+- [Comet Annotation Queues Api Phrasing Overlay](https://apis.io/overlays/comet/comet-annotation-queues-api-phrasing-overlay/)
+- [Comet Assertion Results Api Phrasing Overlay](https://apis.io/overlays/comet/comet-assertion-results-api-phrasing-overlay/)
+- [Comet Attachments Api Phrasing Overlay](https://apis.io/overlays/comet/comet-attachments-api-phrasing-overlay/)
+- [Comet Automation Rule Evaluators Api Certification Overlay](https://apis.io/overlays/comet/comet-automation-rule-evaluators-api-certification-overlay/)
+- [Comet Automation Rule Evaluators Api Phrasing Overlay](https://apis.io/overlays/comet/comet-automation-rule-evaluators-api-phrasing-overlay/)
+- [Comet Chat Completions Api Phrasing Overlay](https://apis.io/overlays/comet/comet-chat-completions-api-phrasing-overlay/)
+- [Comet Check Api Certification Overlay](https://apis.io/overlays/comet/comet-check-api-certification-overlay/)
+- [Comet Check Api Phrasing Overlay](https://apis.io/overlays/comet/comet-check-api-phrasing-overlay/)
+- [Comet Dashboards Api Certification Overlay](https://apis.io/overlays/comet/comet-dashboards-api-certification-overlay/)
+- [Comet Dashboards Api Phrasing Overlay](https://apis.io/overlays/comet/comet-dashboards-api-phrasing-overlay/)
+- [Comet Datasets Api Certification Overlay](https://apis.io/overlays/comet/comet-datasets-api-certification-overlay/)
+- [Comet Datasets Api Phrasing Overlay](https://apis.io/overlays/comet/comet-datasets-api-phrasing-overlay/)
+- [Comet Environments Api Certification Overlay](https://apis.io/overlays/comet/comet-environments-api-certification-overlay/)
+- [Comet Environments Api Phrasing Overlay](https://apis.io/overlays/comet/comet-environments-api-phrasing-overlay/)
+- [Comet Experiments Api Certification Overlay](https://apis.io/overlays/comet/comet-experiments-api-certification-overlay/)
+- [Comet Experiments Api Phrasing Overlay](https://apis.io/overlays/comet/comet-experiments-api-phrasing-overlay/)
+- [Comet Feedback Definitions Api Certification Overlay](https://apis.io/overlays/comet/comet-feedback-definitions-api-certification-overlay/)
+- [Comet Feedback Definitions Api Phrasing Overlay](https://apis.io/overlays/comet/comet-feedback-definitions-api-phrasing-overlay/)
+- [Comet Guardrails Api Phrasing Overlay](https://apis.io/overlays/comet/comet-guardrails-api-phrasing-overlay/)
+- …and 38 more published on APIs.io
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Comet API Rules](https://apis.io/rules/comet/comet-rules/)
 
 #### Security (3)
 
@@ -185,6 +269,12 @@ Published request limits.
 
 - [Comet Rate Limits](https://apis.io/rate-limits/comet/comet-rate-limits/)
 
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Comet Finops](https://apis.io/finops/comet/comet-finops/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
@@ -205,18 +295,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 62.8** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 65.1** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 44.0 |
-| Contract governance | 4.5 |
-| Operational transparency | 65.8 |
+| Contract quality | 50.0 |
+| Contract governance | 18.2 |
+| Operational transparency | 61.9 |
 | Developer ergonomics | 73.2 |
-| Access clarity | 78.9 |
+| Access clarity | 85.1 |
 
-**Agent readiness 33.1** — agent-ready
+**Agent readiness 47.8** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -224,7 +314,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | — |
 | Reversibility Documented | documented (partial credit) |
 | MCP Server | platform (partial credit) |
-| Auth Clarity | bearer (partial credit) |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
 | OpenAPI Examples | partial |
@@ -235,14 +325,19 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | — |
-| Protected Resource Metadata | — |
-| Dynamic Client Registration | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 29.4** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 21.8** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/comet/](https://apis.io/providers/comet/).
 
